@@ -1,0 +1,11 @@
+#:schema ../plugin.schema.json
+id = "git"
+name = "Git"
+version = "1.0.0"
+contract = "1.22"
+description = "Source control panel: review changes, stage, commit, and browse history"
+license = "MIT"
+capabilities = ["process"]
+
+[[stores]]
+name = "prefs"

@@ -1,0 +1,12 @@
+#:schema ../plugin.schema.json
+id = "canvas"
+name = "Canvas"
+version = "1.0.0"
+contract = "1.22"
+description = "Design canvas: preview HTML UI designs in the side panel and send feedback to chat"
+license = "MIT"
+capabilities = ["embeds", "workspace-write"]
+
+[[stores]]
+name = "selected"
+scope = "session"
